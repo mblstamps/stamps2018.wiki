@@ -43,7 +43,7 @@ To connect, we'll use **ssh**, a command that let's us establish a secure connne
 
 `ssh <USERNAME>@class.mbl.edu`
 
-Don't include the brackets. For example, if your username was "bsmith", the command would look like `ssh bsmith@class.mbl.edu`. 
+Don't include the brackets. For example, if your username were "bsmith", the command would look like `ssh bsmith@class.mbl.edu`. 
 
 The first time you log in you will get a message about security. Type "yes", and press `enter`. 
 
