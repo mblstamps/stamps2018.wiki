@@ -47,7 +47,7 @@ Don't include the brackets. For example, if your username was "bsmith", the comm
 
 The first time you log in you will get a message about security. Type "yes", and press `enter`. 
 
-Then it will ask you for your password. Type the password listed on your badge and press `enter`; the cursor will not respond, but it is still be entered as you type.
+Then it will ask you for your password. Type the password listed on your badge and press `enter`; the cursor will not respond, but it is still being entered as you type.
 
 This will take you to a prompt that might look like this "-bash-4.2$ ". This is called the 'gateway'. We won't be doing our work here though, we're going to take one more step and log into specific servers so we don't overload the computing resources. 
 
