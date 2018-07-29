@@ -99,7 +99,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 12:00 | Lunch   | 
 | 14:00 | Taxonomic annotation and phylogeny (Tandy Warnow) |
 | 17:00 | Dinner  | 
-| 19:00 | [Project introductions](projects/info.md) |
+| 19:00 | [Project introductions](https://github.com/mblstamps/stamps2018/wiki/Projects) |
 
 #### <a name="24"></a> Thursday 02 August 2018
 | Time       | Activity        |
