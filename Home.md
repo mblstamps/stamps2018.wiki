@@ -44,7 +44,7 @@ See these [installation notes](https://github.com/mblstamps/stamps2018/wiki/Inst
 
 ### Code of Conduct and Accessibility
 
-* We operate under a [Code of Conduct](CoC.md)
+* We operate under a [Code of Conduct](https://github.com/mblstamps/stamps2018/wiki/Code-of-Conduct)
 * If you have any accessibility needs or need designated time or space for nursing, contact Tracy Teal or MBL's [Equal Employment Opportunity Coordinator](http://www.mbl.edu/hr/employment/equal-employment-opportunity-affirmative-action/accommodation-of-individuals-with-disabilities/)
 
 ### Course Communications and Notes
