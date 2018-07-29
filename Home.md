@@ -4,7 +4,7 @@ Welcome to the stamps2018 wiki!
 
 Schedule and information for STAMPS 2018 [#stamps2018](https://twitter.com/hashtag/stamps2018)
 
-See these [installation notes](installation.md) notes on what to install before the course.
+See these [installation notes](https://github.com/mblstamps/stamps2018/wiki/Installation) notes on what to install before the course.
 
 # Schedule STAMPS 2018
 * [29 July 2018](#20) <br>
@@ -59,7 +59,7 @@ See these [installation notes](installation.md) notes on what to install before 
 ### Installation notes
 
 You will need various tools and software packages throughout the course. 
-[Installation instructions](installation.md)
+[Installation instructions](https://github.com/mblstamps/stamps2018/wiki/Installation)
 
 # Schedule
 
