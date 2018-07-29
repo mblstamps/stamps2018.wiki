@@ -1,6 +1,4 @@
-Welcome to the stamps2018 wiki!
-
-# STAMPS 2018
+# Welcome to the STAMPS2018 wiki!
 
 Schedule and information for STAMPS 2018 [#stamps2018](https://twitter.com/hashtag/stamps2018)
 
