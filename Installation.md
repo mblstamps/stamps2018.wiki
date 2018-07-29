@@ -59,6 +59,6 @@ Again, don't include the brackets. For example, if your class number is "class-0
 
 Then if it asks for you password again, enter it the same way as above and press `enter`.
 
-Now you're at the command line prompt that you'll use for much of the course.
+Now you're at the command-line prompt that you'll use for much of the course.
 
 ## Other tools used in the course
