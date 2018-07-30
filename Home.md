@@ -53,7 +53,7 @@ See these [installation notes](https://github.com/mblstamps/stamps2018/wiki/Inst
 * [Course etherpad for notes: https://pad.carpentries.org/stamps2018](https://pad.carpentries.org/stamps2018)
 * [Relevant papers: https://www.zotero.org/groups/2210798/mblstamps](https://www.zotero.org/groups/2210798/mblstamps)
 * [Additional resources](https://github.com/mblstamps/stamps2018/wiki/Resources)
-* [Course presentations]()
+* [Course presentations](https://drive.google.com/open?id=1B99zjB9_9Mf7sNLC3hbUpFSp-Hin_9Wj)
 
 ### Installation notes
 
