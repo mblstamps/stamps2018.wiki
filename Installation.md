@@ -40,7 +40,7 @@ There is an MBL-GUEST network that should work just fine. If you want to try con
 
 ## Connecting to the MBL Servers
 
-On your badge (name tag badge with the pin), you have a username and password. That will be your account for the course. 
+On your badge (name-tag badge with the pin), you have a username and password. That will be your account for the course. 
 
 To connect, we'll use **ssh**, a command that let's us establish a secure connnection. At the command line type the following, but replace "\<USERNAME\>" with your username:
 
