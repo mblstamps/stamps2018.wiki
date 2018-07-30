@@ -86,7 +86,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 09:00 |  Introduction to MBL (note: in Lillie auditorium) |
 | 10:15 | Metagenomics approaches, course structure (Mihai Pop) |
 | 12:15 | Promega Lunch (Swope private dining room)   |
-| 14:00 | Statistics & statistical thinking (Amy Willis) |
+| 14:00 | [Statistics & statistical thinking](https://github.com/adw96/stamps2018/blob/master/statistics/statistics-lecture.pdf) (Amy Willis) |
 | 17:00 | Dinner  | 
 | 19:00 | _Guest Lecture:_ Jay Lennon |
 | 20:00 | _Tutorial_: phyloseq (Susan Holmes) |
@@ -104,7 +104,7 @@ All activities are in Loeb G70 unless otherwise noted
 #### <a name="24"></a> Thursday 02 August 2018
 | Time       | Activity        |
 | ------------- |:-------------:| 
-| 09:30 | Statistical estimation: alpha diversity, beta diversity, differential abundance (Amy Willis) |
+| 09:30 | Statistical estimation: diversity & abundance (Amy Willis) |
 | 12:00 | Lunch   |
 | 14:00 | Documentation and Interaction with RStudio, Shiny (JJ) |
 | 15:00 | Break |
