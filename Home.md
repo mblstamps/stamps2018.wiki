@@ -53,6 +53,7 @@ See these [installation notes](https://github.com/mblstamps/stamps2018/wiki/Inst
 * [Course etherpad for notes: https://pad.carpentries.org/stamps2018](https://pad.carpentries.org/stamps2018)
 * [Relevant papers: https://www.zotero.org/groups/2210798/mblstamps](https://www.zotero.org/groups/2210798/mblstamps)
 * [Additional resources](https://github.com/mblstamps/stamps2018/wiki/Resources)
+* [Course presentations]()
 
 ### Installation notes
 
@@ -70,7 +71,7 @@ All activities are in Loeb G70 unless otherwise noted
 #### <a name="21"></a> Monday 30 July 2018
 | Time       | Activity        |
 | ------------- |:-------------:|
-| 09:00      | Welcome & Code of Conduct (Mihai Pop and Tracy Teal) |
+| 09:00      | [Welcome & Code of Conduct](https://drive.google.com/drive/u/0/folders/1B99zjB9_9Mf7sNLC3hbUpFSp-Hin_9Wj) (Mihai Pop and Tracy Teal) |
 | 09:15 | Introduction to MBL and Microbiome Science (Mitch Sogin) |
 | 10:15 | Break|
 | 10:30 | _Tutorial_: [Introduction to the command line](https://astrobiomike.github.io/stamps2018/unix_intro) & MBL infrastructure (Mike Lee) |
