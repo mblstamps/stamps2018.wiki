@@ -34,10 +34,13 @@ Rstudio is an interface for R that not only makes everything you will do in R ea
 
 Download and install the appropriate version of RStudio for your system from here: https://www.rstudio.com/products/rstudio/download/#download
 
+## Connecting to MBL WiFi
+
+There is an MBL-GUEST network that should work just fine. If you want to try connecting to the MBL-REGISTERED network, the username and password are both the same, and that is your first and last initials, followed by the numbers written next to the barcode on your MBL ID (the hard card you got from security after check-in). 
 
 ## Connecting to the MBL Servers
 
-On your badge, you have a username and password. That will be your account for the course. 
+On your badge (name tag badge with the pin), you have a username and password. That will be your account for the course. 
 
 To connect, we'll use **ssh**, a command that let's us establish a secure connnection. At the command line type the following, but replace "\<USERNAME\>" with your username:
 
