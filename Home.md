@@ -120,7 +120,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 12:00 | Lunch   |
 | 14:00 | QIIME2 (Rob Knight) |
 | 17:00 | Dinner |
-| 19:00 |    |
+| 20:00 | Friday Evening Lecture: Dianne Newman "Life without Oxygen" (Lillie Auditorium) |
 
 
 #### <a name="26"></a> Saturday 04 August 2018
