@@ -50,9 +50,9 @@ See these [installation notes](https://github.com/mblstamps/stamps2018/wiki/Inst
 ### Course Communications and Notes
 
 * [Slack](https://stamps2018.slack.com/)
-* [Course Google doc for notes: https://tinyurl.com/stamps2018notes](https://tinyurl.com/stamps2018notes)
-* Relevant papers
-* Additional resources
+* [Course etherpad for notes: https://pad.carpentries.org/stamps2018](https://pad.carpentries.org/stamps2018)
+* [Relevant papers: https://www.zotero.org/groups/2210798/mblstamps](https://www.zotero.org/groups/2210798/mblstamps)
+* [Additional resources](https://github.com/mblstamps/stamps2018/wiki/Resources)
 
 ### Installation notes
 
