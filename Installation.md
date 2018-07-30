@@ -40,9 +40,14 @@ There is an MBL-GUEST network that should work just fine. If you want to try con
 
 ## Connecting to the MBL Servers
 
+> **If you are on the MBL-GUEST or eduroam WiFi network, start with Step 1, and then go to Step 2. If you are on the MBL-REGISTERED WiFi network, skip Step 1 and start at Step 2.**
+
 On your badge (name-tag badge with the pin), you have a username and password. That will be your account for the course. 
 
-To connect, we'll use **ssh**, a command that let's us establish a secure connnection. At the command line type the following, but replace "\<USERNAME\>" with your username:
+To connect, we'll use **ssh**, a command that let's us establish a secure connection. 
+
+**Step 1**  
+At the command line type the following, but replace "\<USERNAME\>" with your username:
 
 `ssh <USERNAME>@class.mbl.edu`
 
@@ -52,16 +57,19 @@ The first time you log in you will get a message about security. Type "yes", and
 
 Then it will ask you for your password. Type the password listed on your badge and press `enter`; the cursor will not respond, but it is still being entered as you type.
 
-This will take you to a prompt that might look like this "-bash-4.2$ ". This is called the 'gateway'. We won't be doing our work here though, we're going to take one more step and log into specific servers so we don't overload the computing resources. 
+So far, we just logged into what is called a 'gateway'. We won't be doing our work here though, we're going to take one more step and log into specific servers so we don't overload the computing resources. 
 
-On your badge you also have something that says a class and a number, e.g. "class-03". Now we want to `ssh` into that specific server, so enter the following, but change the "\<??>\" to your specific class number:
+**Step 2**  
+On your badge you also have something that says a class and a number, e.g. "class-09". That specifies which server you should be working on. So now we want to `ssh` into that specific server.  so enter the following, again change the "\<USERNAME\>" to your username, and change the "\<??>\" to your specific class number:
 
-`ssh class-<??>` 
+```
+ssh <USERNAME>@class-<??>
+``` 
 
-Again, don't include the brackets. For example, if your class number is "class-03", the command would look like: `ssh class-03`.
+Again, don't include the brackets. For example, if our user bsmith had "class-09" as their class number, the command would look like: `ssh bsmith@class-09`.
 
 Then if it asks for you password again, enter it the same way as above and press `enter`.
 
-Now you're at the command-line prompt that you'll use for much of the course.
+Now you're logged into the server that you'll use for much of the course.
 
 ## Other tools used in the course
