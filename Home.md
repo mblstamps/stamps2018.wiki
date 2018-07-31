@@ -89,7 +89,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 14:00 | [Statistics & statistical thinking](https://github.com/adw96/stamps2018/blob/master/statistics/statistics-lecture.pdf) (Amy Willis) |
 | 17:00 | Dinner  | 
 | 19:00 | _Guest Lecture:_ Jay Lennon |
-| 20:00 | [Lab Tutorial: phyloseq (Susan Holmes)](http://bios221.stanford.edu/stamps/Phyloseq_Lab.html) |
+| 20:00 | [Intro to phyloseq pdf](http://bios221.stanford.edu/stamps/UseR-Phyloseq-STAMPS.pdf)  and hands-on [Lab:html](http://bios221.stanford.edu/stamps/Phyloseq_Lab.html) Susan Holmes |
 
 #### <a name="23"></a>  Wednesday 01 August 2018
 | Time       | Activity        |
