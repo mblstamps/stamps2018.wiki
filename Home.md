@@ -95,8 +95,8 @@ All activities are in Loeb G70 unless otherwise noted
 | Time       | Activity        |
 | ------------- |:-------------:|
 | 09:00 | _Lecture:_ OTU Clustering and workflow (Tracy Teal)   |
-| 10:00 | Amplicon sequence variant assignment--DADA2 (Susan Holmes)  |
-| 11:00 | [DADA2-Tutorial and lab](http://benjjneb.github.io/dada2/tutorial.html) |
+| 10:00 | [Amplicon sequence variant assignment--DADA2](DADA_Introduction.pdf) (Susan Holmes)  |
+| 11:00 | [DADA2-Tutorial and lab](http://bios221.stanford.edu/stamps/Slides_DADA_links.html) |
 | 12:00 | Lunch (Optional: 12:00 - 1:00 "How to Share and Promote Your Science Using Social Media" Meigs Room [Registration required](https://docs.google.com/forms/d/e/1FAIpQLSdgS7-hY0XJgBh0qy576r9DdOnvzMltGjDbphMMgQRbnzH7aA/viewform)  | 
 | 14:00 | [Taxonomic annotation and phylogeny](https://drive.google.com/open?id=1LLvFBAyEyaES5NobeCtLf42rGyXkRQO2) (Tandy Warnow) |
 | 17:00 | Dinner  | 
