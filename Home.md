@@ -78,7 +78,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 12:00 | Lunch   | 
 | 14:00 | _Tutorial:_ [Introduction to R](https://datacarpentry.org/R-ecology-lesson/) (Tracy Teal) |
 | 17:00 | Dinner  | McCrary Dining Hall   |
-| 19:00 | Open lab tutorials: [More R](https://github.com/mblstamps/stamps2018/tree/master/R_tutorial); [More Unix](https://astrobiomike.github.io/stamps2018/); [Link for Windows users for download](https://github.com/adw96/stamps2018/tree/master/r) |
+| 19:00 | Open lab tutorials: [More R](https://github.com/mblstamps/stamps2018/tree/master/R_tutorial); [More Unix](https://astrobiomike.github.io/stamps2018/) |
 
 #### <a name="22"></a> Tuesday 31 July 2018
 | Time       | Activity        | 
