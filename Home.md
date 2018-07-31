@@ -89,13 +89,14 @@ All activities are in Loeb G70 unless otherwise noted
 | 14:00 | [Statistics & statistical thinking](https://github.com/adw96/stamps2018/blob/master/statistics/statistics-lecture.pdf) (Amy Willis) |
 | 17:00 | Dinner  | 
 | 19:00 | _Guest Lecture:_ Jay Lennon |
-| 20:00 | _Tutorial_: phyloseq (Susan Holmes) |
+| 20:00 | [Lab Tutorial: phyloseq (Susan Holmes)](http://bios221.stanford.edu/stamps/Phyloseq_Lab.html) |
 
 #### <a name="23"></a>  Wednesday 01 August 2018
 | Time       | Activity        |
 | ------------- |:-------------:|
 | 09:00 | _Lecture:_ OTU Clustering and workflow (Tracy Teal)   |
 | 10:00 | Amplicon sequence variant assignment--DADA2 (Susan Holmes)  |
+| 11:00 | DADA2-Tutorial and lab|
 | 12:00 | Lunch (Optional: 12:00 - 1:00 "How to Share and Promote Your Science Using Social Media" Meigs Room [Registration required](https://docs.google.com/forms/d/e/1FAIpQLSdgS7-hY0XJgBh0qy576r9DdOnvzMltGjDbphMMgQRbnzH7aA/viewform)  | 
 | 14:00 | [Taxonomic annotation and phylogeny](https://drive.google.com/open?id=1LLvFBAyEyaES5NobeCtLf42rGyXkRQO2) (Tandy Warnow) |
 | 17:00 | Dinner  | 
@@ -106,11 +107,11 @@ All activities are in Loeb G70 unless otherwise noted
 | ------------- |:-------------:| 
 | 09:30 | Statistical estimation: diversity & abundance (Amy Willis) |
 | 12:00 | Lunch   |
-| 14:00 | Documentation and Interaction with RStudio, Shiny (JJ) |
+| 14:00 | Documentation, notebooks and interaction with RStudio, Shiny (JJ) |
 | 15:00 | Break |
 | 15:15 | Exploratory multivariate visualization (Susan Holmes)  |
 | 17:00 | Dinner |
-| 19:00 | Heterogeneous Data (Susan Holmes) |
+| 19:00 | Heterogeneous Data, networks and tests. (Susan Holmes) |
 | 20:00 | _Open Lab_ |
 
 #### <a name="25"></a> Friday 03 August 2018
