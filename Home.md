@@ -96,7 +96,7 @@ All activities are in Loeb G70 unless otherwise noted
 | ------------- |:-------------:|
 | 09:00 | _Lecture:_ OTU Clustering and workflow (Tracy Teal)   |
 | 10:00 | Amplicon sequence variant assignment--DADA2 (Susan Holmes)  |
-| 12:00 | Lunch (Optional: 12:00 - 1:00 "How to Share and Promote Your Science Using Social Media" Meigs Room [Registration required](http://www.mbl.edu/success/)  | 
+| 12:00 | Lunch (Optional: 12:00 - 1:00 "How to Share and Promote Your Science Using Social Media" Meigs Room [Registration required](https://docs.google.com/forms/d/e/1FAIpQLSdgS7-hY0XJgBh0qy576r9DdOnvzMltGjDbphMMgQRbnzH7aA/viewform)  | 
 | 14:00 | [Taxonomic annotation and phylogeny](https://drive.google.com/open?id=1LLvFBAyEyaES5NobeCtLf42rGyXkRQO2) (Tandy Warnow) |
 | 17:00 | Dinner  | 
 | 19:00 | [Project introductions](https://github.com/mblstamps/stamps2018/wiki/Projects) |
