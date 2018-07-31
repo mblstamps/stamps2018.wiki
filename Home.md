@@ -84,7 +84,7 @@ All activities are in Loeb G70 unless otherwise noted
 | Time       | Activity        | 
 | ------------- |:-------------:| 
 | 09:00 |  Introduction to MBL (note: in Lillie auditorium) |
-| 10:15 | Metagenomics approaches, course structure (Mihai Pop) |
+| 10:15 | [Metagenomics approaches, course structure](https://drive.google.com/open?id=10dSCZ4ZSQcn4DV7WWZH5ndTgLZ6M_SuK) (Mihai Pop) |
 | 12:15 | Promega Lunch (Swope private dining room)   |
 | 14:00 | [Statistics & statistical thinking](https://github.com/adw96/stamps2018/blob/master/statistics/statistics-lecture.pdf) (Amy Willis) |
 | 17:00 | Dinner  | 
