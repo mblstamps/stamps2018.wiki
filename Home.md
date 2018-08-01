@@ -99,7 +99,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 11:00 | [DADA2-Tutorial and lab](http://bios221.stanford.edu/stamps/Slides_DADA_links.html) |
 ....| [DADA2-Tutorial and lab Rmd](http://bios221.stanford.edu/stamps/Slides_DADA_links.Rmd) |
 | 12:00 | Lunch (Optional: 12:00 - 1:00 "How to Share and Promote Your Science Using Social Media" Meigs Room [Registration required](https://docs.google.com/forms/d/e/1FAIpQLSdgS7-hY0XJgBh0qy576r9DdOnvzMltGjDbphMMgQRbnzH7aA/viewform)  | 
-| 14:00 | [Taxonomic annotation and phylogeny](https://drive.google.com/open?id=1LLvFBAyEyaES5NobeCtLf42rGyXkRQO2) (Tandy Warnow) |
+| 14:00 | [Taxonomic annotation and phylogeny](https://drive.google.com/open?id=1LLvFBAyEyaES5NobeCtLf42rGyXkRQO2) (Tandy Warnow); [Link to tutorial github](https://github.com/MGNute/stamps-tutorial)  |
 | 17:00 | Dinner  | 
 | 19:00 | [Project introductions](https://github.com/mblstamps/stamps2018/wiki/Projects) |
 
