@@ -97,6 +97,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 09:00 | _Lecture:_ [OTU Clustering and workflow](https://drive.google.com/open?id=1RY_sWq1U43DTQc6JBNjU6dqKPoI1BY3d) (Tracy Teal); [Generic amplicon pipeline overview pdf](https://ndownloader.figshare.com/files/12367181)  |
 | 10:00 | [Amplicon sequence variant assignment--DADA2](http://bios221.stanford.edu/stamps/DADA_Introduction.pdf) (Susan Holmes)  |
 | 11:00 | [DADA2-Tutorial and lab](http://bios221.stanford.edu/stamps/Slides_DADA_links.html) |
+....| [DADA2-Tutorial and lab Rmd](http://bios221.stanford.edu/stamps/Slides_DADA_links.Rmd) |
 | 12:00 | Lunch (Optional: 12:00 - 1:00 "How to Share and Promote Your Science Using Social Media" Meigs Room [Registration required](https://docs.google.com/forms/d/e/1FAIpQLSdgS7-hY0XJgBh0qy576r9DdOnvzMltGjDbphMMgQRbnzH7aA/viewform)  | 
 | 14:00 | [Taxonomic annotation and phylogeny](https://drive.google.com/open?id=1LLvFBAyEyaES5NobeCtLf42rGyXkRQO2) (Tandy Warnow) |
 | 17:00 | Dinner  | 
