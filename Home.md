@@ -110,7 +110,8 @@ All activities are in Loeb G70 unless otherwise noted
 | 12:00 | Lunch   |
 | 14:00 | Documentation, notebooks and interaction with RStudio, Shiny (JJ) |
 | 15:00 | Break |
-| 15:15 | Exploratory multivariate visualization (Susan Holmes)  |
+| 15:15 | [Exploratory multivariate visualization](http://bios221.stanford.edu/stamps/MultivariateAnalysis.html) (Susan Holmes)  |
+| ....  | [Exploratory multivariate pdf](http://bios221.stanford.edu/stamps/MultivariateAnalysis.pdf)   |
 | 17:00 | Dinner |
 | 19:00 | Heterogeneous Data, networks and tests. (Susan Holmes) |
 | 20:00 | _Open Lab_ |
