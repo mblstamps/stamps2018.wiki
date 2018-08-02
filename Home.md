@@ -106,7 +106,7 @@ All activities are in Loeb G70 unless otherwise noted
 #### <a name="24"></a> Thursday 02 August 2018
 | Time       | Activity        |
 | ------------- |:-------------:| 
-| 09:00 | Statistical estimation: [diversity](https://github.com/adw96/stamps2018/blob/master/estimation/diversity-lecture.pdf), [abundance](https://github.com/adw96/stamps2018/blob/master/estimation/abundance-lecture.pdf), [shotgun data](https://github.com/adw96/stamps2018/blob/master/estimation/wgs-lecture.pdf) (Amy Willis); <br/> [Diversity lab](https://raw.githubusercontent.com/adw96/stamps2018/master/estimation/diversity-lab.R), (Amy Willis); Abundance tutorial [R script](https://raw.githubusercontent.com/adw96/stamps2018/master/estimation/corncob-tutorial.R), [pdf](https://github.com/adw96/stamps2018/blob/master/estimation/corncob-tutorial.pdf) (Bryan Martin) |
+| 09:30 | Statistical estimation: [diversity](https://github.com/adw96/stamps2018/blob/master/estimation/diversity-lecture.pdf), [abundance](https://github.com/adw96/stamps2018/blob/master/estimation/abundance-lecture.pdf), [shotgun data](https://github.com/adw96/stamps2018/blob/master/estimation/wgs-lecture.pdf) (Amy Willis); <br/> [Diversity lab](https://raw.githubusercontent.com/adw96/stamps2018/master/estimation/diversity-lab.R), (Amy Willis); Abundance tutorial [R script](https://raw.githubusercontent.com/adw96/stamps2018/master/estimation/corncob-tutorial.R), [pdf](https://github.com/adw96/stamps2018/blob/master/estimation/corncob-tutorial.pdf) (Bryan Martin) |
 | 12:00 | Lunch   |
 | 14:00 | Documentation, notebooks and interaction with RStudio, Shiny (JJ) |
 | 15:00 | Break |
