@@ -115,6 +115,8 @@ All activities are in Loeb G70 unless otherwise noted
 | | [A Lab to work through on your own: Multivariate Lab with R and ggplot](http://web.stanford.edu/class/bios221/MultivariateLab.html)
 | 17:00 | Dinner |
 | 19:00 | Heterogeneous Data, networks and tests. (Susan Holmes) |
+| ..... | Workflow with networks, graphs and multiple tables](https://www.bioconductor.org/help/course-materials/2017/BioC2017/Day1/Workshops/Microbiome/MicrobiomeWorkflowII.html)|
+| ..... | Workflow with networks, graphs and multiple tables .Rmd](https://www.bioconductor.org/help/course-materials/2017/BioC2017/Day1/Workshops/Microbiome/MicrobiomeWorkflowII.Rmd)|
 | 20:00 | _Open Lab_ |
 
 #### <a name="25"></a> Friday 03 August 2018
