@@ -112,7 +112,6 @@ All activities are in Loeb G70 unless otherwise noted
 | 15:00 | Break |
 | 15:15 | [Exploratory multivariate visualization](http://bios221.stanford.edu/stamps/MultivariateAnalysis.html) (Susan Holmes)  |
 | ....  | [Exploratory multivariate pdf](http://bios221.stanford.edu/stamps/MultivariateAnalysis.pdf)   |
-| 
 | 17:00 | Dinner |
 | 19:00 | Heterogeneous Data, networks and tests. (Susan Holmes) |
 | 20:00 | _Open Lab_ |
@@ -120,9 +119,13 @@ All activities are in Loeb G70 unless otherwise noted
 #### <a name="25"></a> Friday 03 August 2018
 | Time       | Activity        | 
 | ------------- |:-------------:| 
-| 09:00 | QIIME2 (Rob Knight) |
+| 09:00 | Introduction to QIIME 2: [presentation](https://docs.google.com/presentation/d/1AKc91PllE6bzAI-SazL7I0lk_gC0M9g-pEFlJ9QGLM4/edit?usp=sharing) (Rob Knight, Evan Bolyen) |
+| 10:30 | Short Break |
+| 10:45 | QIIME 2 - Upstream processing (Rob Knight, Evan Bolyen) |
 | 12:00 | Lunch   |
-| 14:00 | QIIME2 (Rob Knight) |
+| 14:00 | QIIME 2 - Downstream processing (Rob Knight, Evan Bolyen) |
+| 15:30 | Short Break |
+| 15:45 | QIIME 2 - Downstream processing cont. (Rob Knight, Evan Bolyen) |
 | 17:00 | Dinner |
 | 20:00 | Friday Evening Lecture: Dianne Newman "Life without Oxygen" (Lillie Auditorium) |
 
