@@ -112,7 +112,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 15:00 | Break |
 | 15:15 | [Exploratory multivariate visualization](http://bios221.stanford.edu/stamps/MultivariateAnalysis.html) (Susan Holmes)  |
 | ....  | [Exploratory multivariate pdf](http://bios221.stanford.edu/stamps/MultivariateAnalysis.pdf)   |
-| | [A Lab to work through on your own: Multivariate Lab with R and ggplot](http://web.stanford.edu/class/bios221/MultivariateLab.html)
+| | [A Lab to work through on your own: Multivariate Lab with R and ggplot](http://web.stanford.edu/class/bios221/MultivariateLab.html) <br> Download the required "lakelike" dataset by copying and running this line of code in R: `download.file("https://ndownloader.figshare.com/files/12652499", "lakes.RData") ; load("lakes.RData") ; lakelike`
 | 17:00 | Dinner |
 | 19:00 | Heterogeneous Data, networks and tests. (Susan Holmes) |
 | ..... | [Workflow with networks, graphs and multiple tables](https://www.bioconductor.org/help/course-materials/2017/BioC2017/Day1/Workshops/Microbiome/MicrobiomeWorkflowII.html)|
