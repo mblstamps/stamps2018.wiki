@@ -157,7 +157,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 12:00 | Lunch   | 
 | 14:00 | Strain-level analyses (Titus Brown, Todd Treangen) |
 | 17:00 | Dinner |
-| 19:00 | _Guest Lecture_ |
+| 19:00 | _Automating workflows (Titus Brown)_ |
 | 20:00 | _Open Lab_ |
 
 #### <a name="29"></a> Tuesday 07 August 2018
@@ -168,7 +168,8 @@ All activities are in Loeb G70 unless otherwise noted
 | 12:00 | Lunch   | 
 | 14:00 | Functional analyses (Curtis Huttenhower) |
 | 17:00 | Dinner |
-| 19:00 | _Open Lab_ |
+| 19:00 | _Connecting the pieces: A capstone (Mike Lee)_ |
+| 20:00 | Open Lab |
 
 #### <a name="30"></a> Wednesday 08 August 2018
 
