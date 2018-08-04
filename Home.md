@@ -136,7 +136,7 @@ All activities are in Loeb G70 unless otherwise noted
 
 | Time       | Activity        | 
 | ------------- |:-------------:| 
-| 09:00 | Network analysis (Christian Müller) |
+| 09:00 | Network analysis (Christian Müller) [presentation](https://www.dropbox.com/s/tdwbqe3qjxowwsd/STAMPS_Network_1_2018.pdf?dl=0)|
 | 12:00 | Lunch   | 
 | 14:00 | Introduction to genome assembly (Titus Brown, Todd Treangen) |
 | 17:00 | Lobster boil (Meigs room in Swope)
