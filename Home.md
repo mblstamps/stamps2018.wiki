@@ -160,7 +160,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 10: 15 | Break |
 | 10:30 | Assembly: binning (Christian Müller) |
 | 12:00 | Lunch   | 
-| 14:00 | Strain-level analyses (Titus Brown, Todd Treangen) |
+| 14:00 | Strain-level analyses (Todd Treangen) |
 | 17:00 | Dinner |
 | 19:00 | Automating workflows (Titus Brown) |
 | 20:00 | _Open Lab_ |
