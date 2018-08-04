@@ -142,6 +142,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 11:30 | Network analysis III (Christian Müller) [presentation](https://www.dropbox.com/s/s5a0h8okmxksl4d/STAMPS_Network_3_2018.pdf?dl=0)
 | 12:00 | Lunch   | 
 | 14:00 | Introduction to shotgun metagenomics & metagenome assembly (Titus Brown) |
+| ...   | [Notes](https://hackmd.io/-0ZerkRzQtWfL2U15P8_tA?view) & [presentation](https://osf.io/jde8a/)
 | 15:30 | Evaluating shotgun metagenome assemblies (Todd Treangen) |
 | 17:00 | Lobster boil (Meigs room in Swope)
 
