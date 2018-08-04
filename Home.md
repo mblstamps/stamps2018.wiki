@@ -129,6 +129,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 15:30 | Short Break |
 | 15:45 | QIIME 2 - Downstream processing cont. (Rob Knight, Evan Bolyen) |
 | 17:00 | Dinner |
+| 19:00 | Brief tour of Github |
 | 20:00 | Friday Evening Lecture: Dianne Newman "Life without Oxygen" (Lillie Auditorium) |
 
 
