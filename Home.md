@@ -171,12 +171,13 @@ All activities are in Loeb G70 unless otherwise noted
 | 14:00 | Functional analyses (Curtis Huttenhower) |
 | 17:00 | Dinner |
 | 19:00 | Connecting the pieces: A capstone (Mike Lee) |
-| 20:00 | _Open Lab_ |
+| 20:00 | Course wrap up |
+| 21:00 | _Open Lab_ |
 
 #### <a name="30"></a> Wednesday 08 August 2018
 
 | Time       | Activity        |
 | ------------- |:-------------:| 
 | 09:00 | Presentations by student groups
-| 11:30 | Survey and course close out |
+| 11:30 | Final course close out |
 | 12:00 | Lunch   | 
