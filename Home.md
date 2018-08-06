@@ -143,7 +143,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 12:00 | Lunch   | 
 | 14:00 | Introduction to shotgun metagenomics & metagenome assembly (Titus Brown) |
 | ...   | [Notes](https://hackmd.io/-0ZerkRzQtWfL2U15P8_tA?view) & [presentation](https://osf.io/jde8a/)
-| 15:30 | Evaluating shotgun metagenome assemblies (Todd Treangen) |
+| 15:30 | [Evaluating shotgun metagenome assemblies](https://drive.google.com/open?id=1wGYhj1uQXZyAMFj5a-CnvI-6MywwcviX) (Todd Treangen) |
 | 17:00 | Lobster boil (Meigs room in Swope)
 
 #### <a name="27"></a> Sunday 05 August 2018
