@@ -178,7 +178,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 14:00 | Functional analyses (Curtis Huttenhower) |
 | 17:00 | Dinner |
 | 19:00 | PanPhlAn and multi'omics (Curtis Huttenhower) |
-| 20:00 | Course wrap up |
+| 20:00 | Course wrap up (Mike Lee) – [Outline here](https://astrobiomike.github.io/misc/amplicon_and_metagen), but will be a lot of open discussion! <br> Feel free to send suggested topics to Mike on Slack ahead of time.|
 | 21:00 | _Open Lab_ |
 
 #### <a name="30"></a> Wednesday 08 August 2018
