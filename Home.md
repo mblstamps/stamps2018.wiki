@@ -163,7 +163,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 14:00 | Graph-based variant detection and strain-level analyses (Todd Treangen, Marcus Fedarko) |
 | ..... | [Slides](https://drive.google.com/file/d/1Cyxi1AE_5n5EeYUHaeejp1BpyOAVAr_V/view), [Command-Line MetagenomeScope Tutorial](https://github.com/marbl/MetagenomeScope/blob/master/STAMPS_tutorial.md), [Graph-based variant detection](https://obj.umiacs.umd.edu/stamp/STAMPS/STAMPS_lecture3.pptx) |
 | 17:00 | Dinner |
-| 19:00 | Automating workflows: shell scripts, and snakemake (Titus Brown) |
+| 19:00 | [Automating workflows: shell scripts, and snakemake (Titus Brown)](https://hackmd.io/2G2THPHKRH6EtUl2cS53uQ?view) |
 | 20:00 | Lightning talk on '[how to give a lightning talk](https://github.com/tracykteal/lightning-talks)' |
 | 20:15 | _Open Lab_ |
 
