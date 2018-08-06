@@ -187,4 +187,5 @@ All activities are in Loeb G70 unless otherwise noted
 | ------------- |:-------------:| 
 | 09:00 | Presentations by student groups
 | 11:30 | Final course close out |
+| ...   | [Contact List](https://drive.google.com/open?id=1kjnCZR8x_NU8HDqeXCn9m09e_70jP6Zh3uv2xSvB7Gs)
 | 12:00 | Lunch   | 
