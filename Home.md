@@ -164,7 +164,8 @@ All activities are in Loeb G70 unless otherwise noted
 | ..... | [Slides](https://drive.google.com/file/d/1Cyxi1AE_5n5EeYUHaeejp1BpyOAVAr_V/view), [Command-Line MetagenomeScope Tutorial](https://github.com/marbl/MetagenomeScope/blob/master/STAMPS_tutorial.md), [Graph-based variant detection](https://obj.umiacs.umd.edu/stamp/STAMPS/STAMPS_lecture3.pptx) |
 | 17:00 | Dinner |
 | 19:00 | Automating workflows: shell scripts, and snakemake (Titus Brown) |
-| 20:00 | _Open Lab_ |
+| 20:00 | Lightning talk on '[how to give a lightning talk](https://github.com/tracykteal/lightning-talks)' |
+| 20:15 | _Open Lab_ |
 
 #### <a name="29"></a> Tuesday 07 August 2018
 
