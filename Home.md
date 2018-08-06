@@ -158,7 +158,7 @@ All activities are in Loeb G70 unless otherwise noted
 | ------------- |:-------------:|
 | 09:00 | Assembly: binning (Christian Müller)
 | 10:15 | Break |
-| 10:30 | [Assembly: Reference sequence databases and reference-guided metagenome assembly](https://drive.google.com/open?id=14F-wLK8Im-5_e3HWgdc0mtSHhEzCPj50) </br> [tutorial](https://drive.google.com/open?id=11IDClXFQ-4TknCoeaNfVoL3kXh8yseGf) </br> [Reference Databases](https://drive.google.com/open?id=1iL1K_raQHZPsIxAI2PFnuo3nnPu7Ljp5) </br> (Todd Treangen, Dan Nasko)|
+| 10:30 | [Assembly: Reference sequence databases and reference-guided metagenome assembly](https://drive.google.com/open?id=14F-wLK8Im-5_e3HWgdc0mtSHhEzCPj50) <br> [tutorial](https://drive.google.com/open?id=11IDClXFQ-4TknCoeaNfVoL3kXh8yseGf) <br> [Reference Databases](https://drive.google.com/open?id=1iL1K_raQHZPsIxAI2PFnuo3nnPu7Ljp5) <br> (Todd Treangen, Dan Nasko)|
 | 12:00 | Lunch   | 
 | 14:00 | Graph-based variant detection and strain-level analyses (Todd Treangen, Marcus Fedarko) |
 | ..... | [Command-Line Tutorial](https://github.com/marbl/MetagenomeScope/blob/master/STAMPS_tutorial.md), [MetagenomeScope viewer interface](https://mgsc.umiacs.io) |
