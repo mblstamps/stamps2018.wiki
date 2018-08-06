@@ -25,7 +25,7 @@ See these [installation notes](https://github.com/mblstamps/stamps2018/wiki/Inst
 * Amy Willis
 * Rob Knight
 * Tandy Warnow
-* Christian Müller
+* [Christian Müller](https://www.simonsfoundation.org/team/christian-muller/)
 * [C. Titus Brown](http://ivory.idyll.org/blog)
 * Todd Treangen
 * Curtis Huttenhower
