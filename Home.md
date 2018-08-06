@@ -172,10 +172,11 @@ All activities are in Loeb G70 unless otherwise noted
 | ------------- |:-------------:| 
 | 09:00 | K-mers are awesome (Titus Brown)
 | ...   | (alt title: Witness the power of this fully armed and operational k-mer software)
-| 12:00 | Lunch   | 
+| 12:00 | Photo outside Lillie!   |
+| 12:30 | Lunch with Optional 'Career Conversations' in Swope Cafeteria side room | 
 | 14:00 | Functional analyses (Curtis Huttenhower) |
 | 17:00 | Dinner |
-| 19:00 | Connecting the pieces: A capstone (Mike Lee) |
+| 19:00 | PanPhlAn and multi'omics (Curtis Huttenhower) |
 | 20:00 | Course wrap up |
 | 21:00 | _Open Lab_ |
 
