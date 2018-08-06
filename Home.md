@@ -156,8 +156,8 @@ All activities are in Loeb G70 unless otherwise noted
 
 | Time       | Activity        |
 | ------------- |:-------------:|
-| 09:00 | [Assembly: Taxonomy independent binning (Christian Müller)]
-(https://www.dropbox.com/s/736nj2do462vgp4/STAMPS_Binning_2018.pdf?dl=0) <br>|
+| 09:00 | [Assembly: Taxonomy independent binning]
+(https://www.dropbox.com/s/736nj2do462vgp4/STAMPS_Binning_2018.pdf?dl=0) <br> (Christian Müller)|
 | 10:15 | Break |
 | 10:30 | [Assembly: Reference sequence databases and reference-guided metagenome assembly](https://drive.google.com/open?id=14F-wLK8Im-5_e3HWgdc0mtSHhEzCPj50) <br> [Tutorial](https://drive.google.com/open?id=11IDClXFQ-4TknCoeaNfVoL3kXh8yseGf) <br> [Reference Databases](https://drive.google.com/open?id=1iL1K_raQHZPsIxAI2PFnuo3nnPu7Ljp5) <br> (Todd Treangen, Dan Nasko)|
 | 12:00 | Lunch   | 
