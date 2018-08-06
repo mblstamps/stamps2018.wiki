@@ -161,7 +161,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 10:30 | [Assembly: Reference sequence databases and reference-guided metagenome assembly](https://drive.google.com/open?id=14F-wLK8Im-5_e3HWgdc0mtSHhEzCPj50) <br> [Tutorial](https://drive.google.com/open?id=11IDClXFQ-4TknCoeaNfVoL3kXh8yseGf) <br> [Reference Databases](https://drive.google.com/open?id=1iL1K_raQHZPsIxAI2PFnuo3nnPu7Ljp5) <br> (Todd Treangen, Dan Nasko)|
 | 12:00 | Lunch   | 
 | 14:00 | Graph-based variant detection and strain-level analyses (Todd Treangen, Marcus Fedarko) |
-| ..... | [Slides](https://drive.google.com/file/d/1Cyxi1AE_5n5EeYUHaeejp1BpyOAVAr_V/view), [Command-Line MetagenomeScope Tutorial](https://github.com/marbl/MetagenomeScope/blob/master/STAMPS_tutorial.md) |
+| ..... | [Slides](https://drive.google.com/file/d/1Cyxi1AE_5n5EeYUHaeejp1BpyOAVAr_V/view), [Command-Line MetagenomeScope Tutorial](https://github.com/marbl/MetagenomeScope/blob/master/STAMPS_tutorial.md), [Graph-based variant detection](https://obj.umiacs.umd.edu/obj/stamp/STAMPS/STAMPS_lecture3.pptx) |
 | 17:00 | Dinner |
 | 19:00 | Automating workflows: shell scripts, and snakemake (Titus Brown) |
 | 20:00 | _Open Lab_ |
