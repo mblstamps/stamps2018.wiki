@@ -26,7 +26,7 @@ See these [installation notes](https://github.com/mblstamps/stamps2018/wiki/Inst
 * Rob Knight
 * Tandy Warnow
 * Christian Müller
-* Titus Brown
+* [C. Titus Brown](http://ivory.idyll.org/blog)
 * Todd Treangen
 * Curtis Huttenhower
 * Jay Lennon
@@ -156,20 +156,21 @@ All activities are in Loeb G70 unless otherwise noted
 
 | Time       | Activity        |
 | ------------- |:-------------:|
-| 09:00 | Assembly: reference-guided, strain resolution (Todd Treangen)
-| 10: 15 | Break |
-| 10:30 | Assembly: binning (Christian Müller) |
+| 09:00 | Assembly: binning (Christian Müller)
+| 10:15 | Break |
+| 10:30 | Assembly: Reference sequence databases and reference-guided metagenome assembly (Todd Treangen, Dan Nasko)|
 | 12:00 | Lunch   | 
-| 14:00 | Strain-level analyses (Todd Treangen) |
+| 14:00 | Graph-based variant detection and strain-level analyses (Todd Treangen) |
 | 17:00 | Dinner |
-| 19:00 | Automating workflows (Titus Brown) |
+| 19:00 | Automating workflows: shell scripts, and snakemake (Titus Brown) |
 | 20:00 | _Open Lab_ |
 
 #### <a name="29"></a> Tuesday 07 August 2018
 
 | Time       | Activity        |
 | ------------- |:-------------:| 
-| 09:00 | Comparative metagenomics (k-mer based approaches, etc.) (Titus Brown)
+| 09:00 | K-mers are awesome (Titus Brown)
+| ...   | (alt title: Witness the power of this fully armed and operational k-mer software)
 | 12:00 | Lunch   | 
 | 14:00 | Functional analyses (Curtis Huttenhower) |
 | 17:00 | Dinner |
