@@ -172,8 +172,7 @@ All activities are in Loeb G70 unless otherwise noted
 | Time       | Activity        |
 | ------------- |:-------------:| 
 | 09:00 | K-mers are awesome (Titus Brown)
-| ...   | [Introductory tutorial: what is our mystery sample?](https://hackmd.io/Kq25782lSPWrk7oURkUt1g?view)
-| ...   | [k-mers, minhash, and sourmash (ANGUS 2018 tutorial)](https://github.com/mblstamps/stamps2018/blob/sourmash/kmer_tutorial/sourmash.md)
+| ...   | [k-mers, minhash, and sourmash](https://github.com/mblstamps/stamps2018/blob/sourmash/kmer_tutorial/sourmash.md)
 | ...   | [Presentation]()
 | 12:00 | Photo outside Lillie!   |
 | 12:30 | Lunch with Optional 'Career Conversations' in Swope Cafeteria side room | 
