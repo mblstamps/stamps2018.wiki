@@ -172,8 +172,8 @@ All activities are in Loeb G70 unless otherwise noted
 | Time       | Activity        |
 | ------------- |:-------------:| 
 | 09:00 | K-mers are awesome (Titus Brown)
-| ...   | [k-mers, minhash, and sourmash](https://github.com/mblstamps/stamps2018/blob/sourmash/kmer_tutorial/sourmash.md)
-| ...   | [Presentation](https://osf.io/8d56n/)
+| ...   | [Tutorial/discussion: k-mers, minhash, and sourmash](https://github.com/mblstamps/stamps2018/blob/sourmash/kmer_tutorial/sourmash.md)
+| ...   | [Presentation: more on k-mers](https://osf.io/8d56n/)
 | 12:00 | Photo outside Lillie!   |
 | 12:30 | Lunch with Optional 'Career Conversations' in Swope Cafeteria side room | 
 | 14:00 | [Functional analyses](https://www.dropbox.com/sh/2brlx3oeiqas3kp/AABlW97FJnjRfdmX34yqy-5Oa?dl=0) (Curtis Huttenhower) |
