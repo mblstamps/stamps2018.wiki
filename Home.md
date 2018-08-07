@@ -175,7 +175,7 @@ All activities are in Loeb G70 unless otherwise noted
 | ...   | (alt title: Witness the power of this fully armed and operational k-mer software)
 | 12:00 | Photo outside Lillie!   |
 | 12:30 | Lunch with Optional 'Career Conversations' in Swope Cafeteria side room | 
-| 14:00 | Functional analyses (Curtis Huttenhower) |
+| 14:00 | [Functional analyses](https://www.dropbox.com/sh/2brlx3oeiqas3kp/AABlW97FJnjRfdmX34yqy-5Oa?dl=0) (Curtis Huttenhower) |
 | 17:00 | Dinner |
 | 19:00 | PanPhlAn and multi'omics (Curtis Huttenhower) |
 | 20:00 | Course wrap up (Mike Lee) – [Outline here](https://astrobiomike.github.io/misc/amplicon_and_metagen), but will be a lot of open discussion! <br> Feel free to send suggested topics to Mike on Slack ahead of time.|
