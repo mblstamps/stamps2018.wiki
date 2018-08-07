@@ -28,7 +28,7 @@ See these [installation notes](https://github.com/mblstamps/stamps2018/wiki/Inst
 * [Christian Müller](https://www.simonsfoundation.org/team/christian-muller/)
 * [C. Titus Brown](http://ivory.idyll.org/blog)
 * Todd Treangen
-* Curtis Huttenhower
+* [Curtis Huttenhower](http://huttenhower.sph.harvard.edu)
 * Jay Lennon
 
 # Workshop TAs
@@ -176,9 +176,15 @@ All activities are in Loeb G70 unless otherwise noted
 | ...   | [Presentation: more on k-mers](https://osf.io/8d56n/)
 | 12:00 | Photo outside Lillie!   |
 | 12:30 | Lunch with Optional 'Career Conversations' in Swope Cafeteria side room | 
-| 14:00 | [Functional analyses](https://www.dropbox.com/sh/2brlx3oeiqas3kp/AABlW97FJnjRfdmX34yqy-5Oa?dl=0) (Curtis Huttenhower) |
+| 14:00 | [Functional analysis of microbial communities](https://www.dropbox.com/s/y5qnquyb9hprj50/stamps01-intro_08-06-18.pptx?dl=0) (Curtis Huttenhower) |
+| 14:30 | [Functional profiling with HUMAnN2](https://www.dropbox.com/s/prcwtgiknq5izl7/stamps02-humann2_08-06-18.pptx?dl=0) and the [bioBakery](https://www.dropbox.com/s/e7lv0k1r9g83798/stamps03-biobakery_08-06-18.pptx?dl=0) |
+| 15:00 | [HUMAnN2 lab](https://bitbucket.org/biobakery/biobakery/wiki/humann2) |
+| 15:40 | Break |
+| 15:50 | Other microbial community analyses and reproducible workflows with the [bioBakery](http://huttenhower.sph.harvard.edu/biobakery) |
+| 16:10 | [Reference-based strain profiling, StrainPhlAn, and PanPhlAn](https://www.dropbox.com/s/ku5xlphwje03uqs/stamps04-strains_08-06-18.pptx?dl=0) |
+| 16:30 | [StrainPhlAn lab](https://bitbucket.org/biobakery/biobakery/wiki/strainphlan) |
 | 17:00 | Dinner |
-| 19:00 | PanPhlAn and multi'omics (Curtis Huttenhower) |
+| 19:00 | [The Human Microbiome Project](https://www.dropbox.com/s/cc7tfkd7wvwxn58/stamps05-hmp2_08-06-18.pptx?dl=0) (Curtis Huttenhower) |
 | 20:00 | Course wrap up (Mike Lee) – [Outline here](https://astrobiomike.github.io/misc/amplicon_and_metagen), but will be a lot of open discussion! <br> Feel free to send suggested topics to Mike on Slack ahead of time.|
 | 21:00 | _Open Lab_ |
 
