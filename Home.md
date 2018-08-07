@@ -172,7 +172,9 @@ All activities are in Loeb G70 unless otherwise noted
 | Time       | Activity        |
 | ------------- |:-------------:| 
 | 09:00 | K-mers are awesome (Titus Brown)
-| ...   | (alt title: Witness the power of this fully armed and operational k-mer software)
+| ...   | [Introductory tutorial: what is our mystery sample?](https://hackmd.io/Kq25782lSPWrk7oURkUt1g?view)
+| ...   | [k-mers, minhash, and sourmash (ANGUS 2018 tutorial)](https://angus.readthedocs.io/en/2018/sourmash.html)
+| ...   | [Presentation]()
 | 12:00 | Photo outside Lillie!   |
 | 12:30 | Lunch with Optional 'Career Conversations' in Swope Cafeteria side room | 
 | 14:00 | [Functional analyses](https://www.dropbox.com/sh/2brlx3oeiqas3kp/AABlW97FJnjRfdmX34yqy-5Oa?dl=0) (Curtis Huttenhower) |
