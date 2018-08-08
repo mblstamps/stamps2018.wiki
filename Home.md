@@ -142,7 +142,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 11:30 | Network analysis III (Christian Müller) [presentation](https://www.dropbox.com/s/s5a0h8okmxksl4d/STAMPS_Network_3_2018.pdf?dl=0)
 | 12:00 | Lunch   | 
 | 14:00 | Introduction to shotgun metagenomics & metagenome assembly (Titus Brown) |
-| ...   | [Notes](https://hackmd.io/-0ZerkRzQtWfL2U15P8_tA?view) & [presentation](https://osf.io/jde8a/)
+| ...   | [Notes](https://hackmd.io/-0ZerkRzQtWfL2U15P8_tA?view) & [presentation](https://osf.io/jde8a/) [(annotated PDF)](https://osf.io/g9z5s/)
 | 15:30 | [Evaluating shotgun metagenome assemblies](https://drive.google.com/open?id=1wGYhj1uQXZyAMFj5a-CnvI-6MywwcviX) (Todd Treangen) |
 | 17:00 | Lobster boil (Meigs room in Swope)
 
@@ -173,7 +173,7 @@ All activities are in Loeb G70 unless otherwise noted
 | ------------- |:-------------:| 
 | 09:00 | K-mers are awesome (Titus Brown)
 | ...   | [Tutorial/discussion: k-mers, minhash, and sourmash](https://github.com/mblstamps/stamps2018/blob/sourmash/kmer_tutorial/sourmash.md)
-| ...   | [Presentation: more on k-mers](https://osf.io/8d56n/)
+| ...   | [Presentation: more on k-mers](https://osf.io/8d56n/) [(annotated PDF)](https://osf.io/q5927/)
 | 12:00 | Photo outside Lillie!   |
 | 12:30 | Lunch with Optional 'Career Conversations' in Swope Cafeteria side room | 
 | 14:00 | [Functional analysis of microbial communities](https://www.dropbox.com/s/y5qnquyb9hprj50/stamps01-intro_08-06-18.pptx?dl=0) (Curtis Huttenhower) |
