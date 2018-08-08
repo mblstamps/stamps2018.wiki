@@ -142,7 +142,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 11:30 | Network analysis III (Christian Müller) [presentation](https://www.dropbox.com/s/s5a0h8okmxksl4d/STAMPS_Network_3_2018.pdf?dl=0)
 | 12:00 | Lunch   | 
 | 14:00 | Introduction to shotgun metagenomics & metagenome assembly (Titus Brown) |
-| ...   | [Notes](https://hackmd.io/-0ZerkRzQtWfL2U15P8_tA?view) & [presentation](https://osf.io/jde8a/) [(annotated PDF)](https://osf.io/g9z5s/)
+| ...   | [Notes](https://github.com/mblstamps/stamps2018/blob/master/shotgun-metagenomes.md) & [presentation](https://osf.io/jde8a/) [(annotated PDF)](https://osf.io/g9z5s/)
 | 15:30 | [Evaluating shotgun metagenome assemblies](https://drive.google.com/open?id=1wGYhj1uQXZyAMFj5a-CnvI-6MywwcviX) (Todd Treangen) |
 | 17:00 | Lobster boil (Meigs room in Swope)
 
@@ -163,7 +163,7 @@ All activities are in Loeb G70 unless otherwise noted
 | 14:00 | Graph-based variant detection and strain-level analyses (Todd Treangen, Dan Nasko, Marcus Fedarko) |
 | ..... | [Slides](https://drive.google.com/file/d/1Cyxi1AE_5n5EeYUHaeejp1BpyOAVAr_V/view), [Command-Line MetagenomeScope Tutorial](https://github.com/marbl/MetagenomeScope/blob/master/STAMPS_tutorial.md), [Graph-based variant detection](https://obj.umiacs.umd.edu/stamp/STAMPS/STAMPS_lecture3.pptx) |
 | 17:00 | Dinner |
-| 19:00 | [Automating workflows: shell scripts, and snakemake (Titus Brown)](https://hackmd.io/2G2THPHKRH6EtUl2cS53uQ?view) |
+| 19:00 | [Automating workflows: shell scripts, and snakemake (Titus Brown)](https://github.com/mblstamps/stamps2018/blob/master/workflows.md) |
 | 20:00 | Lightning talk on '[how to give a lightning talk](https://github.com/tracykteal/lightning-talks)' |
 | 20:15 | _Open Lab_ |
 
