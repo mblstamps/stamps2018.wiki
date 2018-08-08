@@ -186,7 +186,8 @@ All activities are in Loeb G70 unless otherwise noted
 | 17:00 | Dinner |
 | 19:00 | [The Human Microbiome Project](https://www.dropbox.com/s/cc7tfkd7wvwxn58/stamps05-hmp2_08-06-18.pptx?dl=0) (Curtis Huttenhower) |
 | 20:00 | Course wrap up (Mike Lee) – [Outline here](https://astrobiomike.github.io/misc/amplicon_and_metagen)|
-| 21:00 | _Open Lab_ |
+| 21:00 | _Open Lab_ and [post-workshop survey](https://docs.google.com/forms/d/e/1FAIpQLSdSGAeTviJavAxmA1au7SB-kfi_TnEftEqNEqcUOsRGRu80nQ/viewform?usp=sf_link) |
+
 
 #### <a name="30"></a> Wednesday 08 August 2018
 
