@@ -72,7 +72,7 @@ All activities are in Loeb G70 unless otherwise noted
 | Time       | Activity        |
 | ------------- |:-------------:|
 | 09:00      | [Welcome & Code of Conduct](https://drive.google.com/drive/u/0/folders/1B99zjB9_9Mf7sNLC3hbUpFSp-Hin_9Wj) (Mihai Pop and Tracy Teal) |
-| 09:15 | Introduction to MBL and Microbiome Science (Mitch Sogin) |
+| 09:15 | [Introduction to MBL and Microbiome Science](https://drive.google.com/open?id=11nxzokOmkX55uXNxYhIq3eGd4fyIX9Hx) (Mitch Sogin) |
 | 10:15 | Break|
 | 10:30 | _Tutorial_: [Introduction to the command line](https://astrobiomike.github.io/stamps2018/unix_intro) & MBL infrastructure (Mike Lee) |
 | 12:00 | Lunch   | 
